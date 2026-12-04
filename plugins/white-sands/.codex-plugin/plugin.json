@@ -1,0 +1,24 @@
+{
+  "name": "white-sands",
+  "version": "0.1.0",
+  "description": "Sign in to a White Sands account from Codex, read games and characters, and wire the game SDK.",
+  "author": {
+    "name": "White Sands Interactive"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["white-sands", "games", "mcp", "agent-skills"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "White Sands",
+    "shortDescription": "Sign in and wire the White Sands game SDK.",
+    "longDescription": "Sign in to a White Sands account, read games and characters, and add the published game SDK. The platform key is shown once and stays out of source.",
+    "developerName": "White Sands Interactive",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": [
+      "Show my White Sands account.",
+      "Add the White Sands SDK to this game."
+    ]
+  }
+}

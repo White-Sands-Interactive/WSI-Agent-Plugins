@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "white-sands",
+  "description": "Sign in to a White Sands account from Claude Code, read games and characters, and wire the game SDK.",
+  "version": "0.1.0",
+  "author": {
+    "name": "White Sands Interactive"
+  },
+  "license": "UNLICENSED"
+}

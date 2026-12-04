@@ -1,0 +1,14 @@
+{
+  "name": "white-sands",
+  "displayName": "White Sands",
+  "description": "Sign in to a White Sands account from Cursor, read games and characters, and wire the game SDK.",
+  "version": "0.1.0",
+  "author": {
+    "name": "White Sands Interactive"
+  },
+  "publisher": "White Sands Interactive",
+  "license": "UNLICENSED",
+  "keywords": ["white-sands", "games", "mcp", "agent-skills"],
+  "skills": "./skills/",
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "white-sands": {
+      "type": "http",
+      "url": "https://app.whitesandsint.com/api/mcp"
+    }
+  }
+}
